@@ -1,0 +1,8 @@
+﻿# Only the playable images (roms/) and the presentation page (README.md, docs/) are published for now.
+# The sources stay local.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/roms/
+!/docs/
